@@ -1,0 +1,12 @@
+flwr==1.37.0
+torch==2.14.0
+pandas==3.0.6
+numpy==2.5.3
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+cryptography==46.0.7
+matplotlib==3.11.2
+seaborn==0.13.2
+PyYAML==6.0.3
+tenseal==0.3.18
+reportlab==5.0.1
